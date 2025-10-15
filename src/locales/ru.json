@@ -1,0 +1,82 @@
+{
+  "title": "Демо: Таблица с табами",
+  "tabs": {
+    "users": "Пользователи",
+    "orders": "Заказы",
+    "stats": "Статистика"
+  },
+  "users": {
+    "title": "Пользователи",
+    "columns": {
+      "id": "ID",
+      "name": "Имя",
+      "email": "Email",
+      "role": "Роль"
+    },
+    "roles": {
+      "Admin": "Администратор",
+      "User": "Пользователь",
+      "Manager": "Менеджер"
+    }
+  },
+  "orders": {
+    "title": "Заказы",
+    "columns": {
+      "id": "ID",
+      "number": "Номер",
+      "customer": "Клиент",
+      "total": "Сумма, ₽",
+      "status": "Статус"
+    },
+    "statuses": {
+      "New": "Новый",
+      "Processing": "В обработке",
+      "Shipped": "Отправлен"
+    }
+  },
+  "stats": {
+    "title": "Статистика",
+    "users": "Пользователей",
+    "orders": "Заказов"
+  },
+  "language": {
+    "switch": "Язык"
+  },
+  "theme": {
+    "light": "Светлая",
+    "dark": "Тёмная"
+  },
+  "weather": {
+    "weatherForecast": "Прогноз погоды",
+    "title": "Прогноз погоды",
+    "backToMain": "На главную",
+    "searchPlaceholder": "Введите название города",
+    "search": "Поиск",
+    "currentLocation": "Моё местоположение",
+    "loading": "Загрузка данных о погоде...",
+    "noData": "Данные о погоде не найдены",
+    "feelsLike": "Ощущается как",
+    "humidity": "Влажность",
+    "pressure": "Давление",
+    "wind": "Ветер",
+    "lang": "ru",
+    "dateLocale": "ru-RU"
+  },
+  "starWars": {
+  "title": "Star Wars Characters",
+  "subtitle": "Исследуйте галактику далёкой-далёкой галактики",
+  "backToMain": "На главную",
+  "loading": "Загрузка персонажей...",
+  "error": "Ошибка загрузки",
+  "totalCharacters": "Всего персонажей",
+  "currentPage": "Страница",
+  "previous": "Предыдущая",
+  "next": "Следующая",
+  "height": "Рост",
+  "mass": "Вес",
+  "birthYear": "Год рождения",
+  "hairColor": "Цвет волос",
+  "eyeColor": "Цвет глаз",
+  "films": "Фильмы"
+  }
+}

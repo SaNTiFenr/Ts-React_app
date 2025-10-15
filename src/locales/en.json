@@ -1,0 +1,82 @@
+{
+  "title": "Demo: Tabbed Table",
+  "tabs": {
+    "users": "Users",
+    "orders": "Orders", 
+    "stats": "Stats"
+  },
+  "users": {
+    "title": "Users",
+    "columns": {
+      "id": "ID",
+      "name": "Name",
+      "email": "Email",
+      "role": "Role"
+    },
+    "roles": {
+      "Admin": "Admin",
+      "User": "User",
+      "Manager": "Manager"
+    }
+  },
+  "orders": {
+    "title": "Orders",
+    "columns": {
+      "id": "ID",
+      "number": "Number",
+      "customer": "Customer",
+      "total": "Total, $",
+      "status": "Status"
+    },
+    "statuses": {
+      "New": "New",
+      "Processing": "Processing",
+      "Shipped": "Shipped"
+    }
+  },
+  "stats": {
+    "title": "Statistics",
+    "users": "Users",
+    "orders": "Orders"
+  },
+  "language": {
+    "switch": "Language"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "weather": {
+    "weatherForecast": "Weather Forecast",
+    "title": "Weather Forecast",
+    "backToMain": "Back to Main",
+    "searchPlaceholder": "Enter city name",
+    "search": "Search",
+    "currentLocation": "My Location",
+    "loading": "Loading weather data...",
+    "noData": "Weather data not found",
+    "feelsLike": "Feels like",
+    "humidity": "Humidity",
+    "pressure": "Pressure",
+    "wind": "Wind",
+    "lang": "en",
+    "dateLocale": "en-US"
+  },
+  "starWars": {
+  "title": "Star Wars Characters",
+  "subtitle": "Explore the galaxy far, far away",
+  "backToMain": "Back to Main",
+  "loading": "Loading characters...",
+  "error": "Loading error",
+  "totalCharacters": "Total characters",
+  "currentPage": "Page",
+  "previous": "Previous",
+  "next": "Next",
+  "height": "Height",
+  "mass": "Mass",
+  "birthYear": "Birth Year",
+  "hairColor": "Hair Color",
+  "eyeColor": "Eye Color",
+  "films": "Films"
+  }
+}
